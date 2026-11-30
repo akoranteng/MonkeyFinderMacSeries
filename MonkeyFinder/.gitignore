@@ -1,2 +1,9 @@
-.DS_Store
-.DS_Store
+# Deployment investigation artifacts
+*.bak
+*.backup2
+*.log
+*.plist
+
+# Build output
+bin/
+obj/
